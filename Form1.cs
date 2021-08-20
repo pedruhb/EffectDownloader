@@ -6,7 +6,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace ClothesUpdater
+namespace EffectDownloader
 {
 	public partial class Form1 : Form
 	{
@@ -22,7 +22,7 @@ namespace ClothesUpdater
 			InitializeComponent();
 			Downloader downloader = new Downloader(this);
 			log = richTextBox1;
-			log.Text = "Welcome to PHB Clothes Updater!\n";
+			log.Text = "Welcome to Effect Downloader!\n";
 			Task.Run(ObtemDadosAtualizados);
 			button1.Enabled = false;
 			button1.Text = "Updating...";
@@ -30,15 +30,12 @@ namespace ClothesUpdater
 
 		private void ObtemDadosAtualizados()
 		{
-
-				string Production = GetLatestProduction();
-				if (Production != null && Production.Contains("PRODUCTION-"))
-				{
-					Escrever($"https://images.habbo.com/gordon/{Production}/figuremap.xml", textBox1); /// figuremap
-					Escrever("https://www.habbo.com/gamedata/figuredata/1", textBox2); /// figuredata
-					Escrever($"https://images.habbo.com/gordon/{Production}/", textBox3); /// production
-				}
-				Invoke(new EnableButtonCallback(EnableDownloadButton));
+			string Production = GetLatestProduction();
+			if (Production != null && Production.Contains("PRODUCTION-"))
+			{
+				Escrever($"https://images.habbo.com/gordon/{Production}/", textBox3); 
+			}
+			Invoke(new EnableButtonCallback(EnableDownloadButton));
 		}
 
 		private void DefinirTexto(string texto, TextBox box)
@@ -107,8 +104,6 @@ namespace ClothesUpdater
 		private void button1_Click(object sender, EventArgs e)
 		{
 			button1.Enabled = false;
-			figuredata = textBox2.Text;
-			figuremap = textBox1.Text;
 			productionUrl = textBox3.Text;
 			Debug.WriteLine(figuredata);
 			Task.Run(StartDownFlash);
@@ -116,7 +111,7 @@ namespace ClothesUpdater
 
 		private void StartDownFlash()
 		{
-			Downloader.startDownloaderFlash(figuremap, figuredata, productionUrl);
+			Downloader.startDownloaderFlash(productionUrl);
 		}
 
 		private void richTextBox1_TextChanged(object sender, EventArgs e)
@@ -132,16 +127,6 @@ namespace ClothesUpdater
 				SendLog("Creating \"downloads\" folder...");
 				Directory.CreateDirectory("downloads");
 			}
-			if (!Directory.Exists("downloads/swf/"))
-			{
-				SendLog("Creating \"swf\" folder...");
-				Directory.CreateDirectory("downloads/swf/");
-			}
-			if (!Directory.Exists("downloads/nitro/"))
-			{
-				SendLog("Creating \"nitro\" folder...");
-				Directory.CreateDirectory("downloads/nitro/");
-			}
 			Process.Start(new ProcessStartInfo()
 			{
 				FileName = Path.GetDirectoryName(AppDomain.CurrentDomain.BaseDirectory.ToString()) + @"\downloads\",
@@ -150,47 +135,9 @@ namespace ClothesUpdater
 			});
 		}
 
-		private void textBox4_TextChanged(object sender, EventArgs e)
+		private void Form1_Load(object sender, EventArgs e)
 		{
 
-		}
-
-		private void button4_Click(object sender, EventArgs e)
-		{
-			button2.Enabled = false;
-			configurationUrl = textBox4.Text;
-			Debug.WriteLine(figuredata);
-			Task.Run(StartDownNitro);
-		}
-
-		private void StartDownNitro()
-		{
-			Downloader.startDownloaderNitro(configurationUrl);
-		}
-
-		private void button3_Click(object sender, EventArgs e)
-		{
-			if (!Directory.Exists("downloads"))
-			{
-				SendLog("Creating \"downloads\" folder...");
-				Directory.CreateDirectory("downloads");
-			}
-			if (!Directory.Exists("downloads/swf/"))
-			{
-				SendLog("Creating \"swf\" folder...");
-				Directory.CreateDirectory("downloads/swf/");
-			}
-			if (!Directory.Exists("downloads/nitro/"))
-			{
-				SendLog("Creating \"nitro\" folder...");
-				Directory.CreateDirectory("downloads/nitro/");
-			}
-			Process.Start(new ProcessStartInfo()
-			{
-				FileName = Path.GetDirectoryName(AppDomain.CurrentDomain.BaseDirectory.ToString()) + @"\downloads\",
-				UseShellExecute = true,
-				Verb = "open"
-			});
 		}
 	}
 }
