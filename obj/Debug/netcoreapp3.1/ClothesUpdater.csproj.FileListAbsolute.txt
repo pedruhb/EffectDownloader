@@ -1,0 +1,16 @@
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Debug\netcoreapp3.1\ClothesUpdater.exe
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Debug\netcoreapp3.1\ClothesUpdater.deps.json
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Debug\netcoreapp3.1\ClothesUpdater.runtimeconfig.json
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Debug\netcoreapp3.1\ClothesUpdater.runtimeconfig.dev.json
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Debug\netcoreapp3.1\ClothesUpdater.dll
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Debug\netcoreapp3.1\ClothesUpdater.pdb
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.csproj.AssemblyReference.cache
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.Form1.resources
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.csproj.GenerateResource.cache
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.AssemblyInfoInputs.cache
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.AssemblyInfo.cs
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.csproj.CoreCompileInputs.cache
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.dll
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.pdb
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.genruntimeconfig.cache
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\netcoreapp3.1\ClothesUpdater.Properties.Resources.resources

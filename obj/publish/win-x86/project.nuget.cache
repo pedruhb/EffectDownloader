@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "z1zUmnlGvBm8OBZ93dzrXncFVlQ46H3EA36PXwcxL7+XWEzQogrNZ1L++VpjCmRcESjXrgVAxrYn6S9aC0RM0w==",
+  "success": true,
+  "projectFilePath": "E:\\Projetos\\ClothesUpdater\\ClothesUpdater\\ClothesUpdater.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pedro\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\5.0.6\\microsoft.netcore.app.runtime.win-x86.5.0.6.nupkg.sha512",
+    "C:\\Users\\pedro\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\5.0.6\\microsoft.windowsdesktop.app.runtime.win-x86.5.0.6.nupkg.sha512",
+    "C:\\Users\\pedro\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\5.0.6\\microsoft.aspnetcore.app.runtime.win-x86.5.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

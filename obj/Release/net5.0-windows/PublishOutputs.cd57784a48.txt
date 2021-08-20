@@ -1,0 +1,5 @@
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Release\net5.0-windows\publish\ClothesUpdater.exe
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Release\net5.0-windows\publish\ClothesUpdater.dll
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Release\net5.0-windows\publish\ClothesUpdater.deps.json
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Release\net5.0-windows\publish\ClothesUpdater.runtimeconfig.json
+E:\Projetos\ClothesUpdater\ClothesUpdater\bin\Release\net5.0-windows\publish\ClothesUpdater.pdb

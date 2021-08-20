@@ -1,0 +1,4 @@
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\net5.0-windows\win-x64\ClothesUpdater.Form1.resources
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\net5.0-windows\win-x64\ClothesUpdater.Properties.Resources.resources
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\net5.0-windows\win-x64\ClothesUpdater.csproj.GenerateResource.cache
+E:\Projetos\ClothesUpdater\ClothesUpdater\obj\Debug\net5.0-windows\win-x64\ClothesUpdater.csproj.AssemblyReference.cache
